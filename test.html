@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mua Phim Premium</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            width: 50%;
+            background: white;
+            padding: 20px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            text-align: center;
+        }
+        h1 {
+            color: #d32f2f;
+            font-size: 24px;
+        }
+        p {
+            font-size: 18px;
+            color: #388e3c;
+            font-weight: bold;
+        }
+        table {
+            width: 100%;
+        }
+        td {
+            padding: 10px;
+        }
+        input, select {
+            width: 100%;
+            padding: 8px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .submit-btn {
+            background-color: #d32f2f;
+            color: white;
+            padding: 10px;
+            font-size: 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+            width: 100%;
+        }
+        .submit-btn:hover {
+            background-color: #b71c1c;
+        }
+    </style>
+    <script>
+        function showSuccessMessage() {
+            alert("Đăng ký mua thành công! Chúc bạn xem phim vui vẻ!");
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <h1>ĐĂNG KÝ MUA PHIM PREMIUM</h1>
+        <p>Khi bạn mua trong tháng này, sẽ được giảm giá 20%!</p>
+        <form onsubmit="showSuccessMessage(); return false;">
+            <table>
+                <tr>
+                    <td>Họ và tên:</td>
+                    <td><input type="text" placeholder="Nhập họ và tên"></td>
+                </tr>
+                <tr>
+                    <td>Email:</td>
+                    <td><input type="email" placeholder="Nhập email của bạn"></td>
+                </tr>
+                <tr>
+                    <td>Số điện thoại:</td>
+                    <td><input type="tel" placeholder="Nhập số điện thoại"></td>
+                </tr>
+                <tr>
+                    <td>Phương thức thanh toán:</td>
+                    <td>
+                        <label><input type="radio" name="payment"> Chuyển khoản</label>
+                        <label><input type="radio" name="payment"> Momo/ZaloPay</label>
+                        <label><input type="radio" name="payment"> Thẻ Visa/MasterCard</label>
+                    </td>
+                </tr>
+            </table>
+            <input type="submit" class="submit-btn" value="Mua ngay">
+        </form>
+    </div>
+</body>
+</html>
