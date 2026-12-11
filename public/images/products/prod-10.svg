@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <radialGradient id="spot" cx="0.5" cy="0.44" r="0.52">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#111827" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#111827"/>
+  <rect width="800" height="600" fill="url(#spot)"/>
+  <g opacity="0.12" stroke="#6366F1" stroke-width="1">
+    <path d="M0 120H800M0 240H800M0 360H800M0 480H800"/>
+    <path d="M160 0V600M320 0V600M480 0V600M640 0V600"/>
+  </g>
+  
+        <rect x="180" y="185" width="440" height="165" rx="16" fill="#0B0F19" stroke="#6366F1" stroke-width="3"/>
+        <rect x="198" y="203" width="404" height="129" rx="10" fill="#1E293B"/>
+        <g fill="#334155">
+          <rect x="212" y="216" width="34" height="22" rx="4"/>
+          <rect x="254" y="216" width="34" height="22" rx="4"/>
+          <rect x="296" y="216" width="34" height="22" rx="4"/>
+          <rect x="338" y="216" width="34" height="22" rx="4"/>
+          <rect x="380" y="216" width="34" height="22" rx="4"/>
+          <rect x="422" y="216" width="34" height="22" rx="4"/>
+          <rect x="464" y="216" width="34" height="22" rx="4"/>
+          <rect x="506" y="216" width="80" height="22" rx="4" fill="#6366F1"/>
+          <rect x="212" y="248" width="52" height="22" rx="4"/>
+          <rect x="272" y="248" width="34" height="22" rx="4"/>
+          <rect x="314" y="248" width="34" height="22" rx="4"/>
+          <rect x="356" y="248" width="34" height="22" rx="4"/>
+          <rect x="398" y="248" width="34" height="22" rx="4"/>
+          <rect x="440" y="248" width="34" height="22" rx="4"/>
+          <rect x="482" y="248" width="104" height="22" rx="4" fill="#06B6D4"/>
+          <rect x="212" y="280" width="68" height="22" rx="4"/>
+          <rect x="288" y="280" width="180" height="22" rx="4" fill="#6366F1" fill-opacity="0.55"/>
+          <rect x="476" y="280" width="52" height="22" rx="4"/>
+          <rect x="536" y="280" width="50" height="22" rx="4"/>
+        </g>
+        
+  <text x="400" y="476" text-anchor="middle" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="23" font-weight="700">Keychron Q1 HE Magnetic</text>
+  <text x="400" y="508" text-anchor="middle" fill="#06B6D4" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600">HALL EFFECT • CNC ALUMINUM 75%</text>
+</svg>
